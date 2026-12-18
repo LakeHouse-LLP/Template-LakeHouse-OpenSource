@@ -69,3 +69,9 @@ Status values: `open` | `fixed` | `promoted`.
 - **Lesson:** `changesets/action` commits as `github-actions[bot]` without `Signed-off-by`, so DCO fails. The Version PR also fails `changeset status` because it already consumed the changesets. First-time workflow approval can also leave runs in `action_required` for that bot.
 - **Action:** Skip DCO for `*[bot]` authors; skip `changeset status` for `changeset-release/*` heads (still run release:validate + pins). Sen can approve waiting workflows once, or a signed empty commit from a human/agent can re-trigger.
 - **Status:** fixed
+
+### 2026-12-17 - Dependabot action bumps do not sync pins.json
+
+- **Lesson:** Dependabot github-actions PRs change workflow SHAs only. Merging the codeql-action 4.39.1 bumps (#30, #31, #32) and scorecard-action 2.5.0 (#29) without updating `.lakehouse/pins.json` left main failing `check:pins`, which blocked every later PR in guards and version-pr. CodeQL sub-actions (init, analyze, upload-sarif) also arrive as separate PRs, so a single one leaves the workflow on mixed versions and analyze fails.
+- **Action:** Aligned the codeql-action and scorecard-action pins to the workflow SHAs already on main. Before merging any github-actions Dependabot PR, add a pins.json sync commit to its branch. CodeQL bumps need all sub-actions updated together, not one PR at a time.
+- **Status:** fixed (pins alignment PR); CodeQL grouping still open
