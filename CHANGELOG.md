@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+### Patch Changes
+
+- [#40](https://github.com/LakeHouse-LLP/Template-LakeHouse-OpenSource/pull/40) [`783eecb`](https://github.com/LakeHouse-LLP/Template-LakeHouse-OpenSource/commit/783eecb1774141844162346a01a88737812bcbbf) Thanks [@zsenarchitect](https://github.com/zsenarchitect)! - Align the github/codeql-action and ossf/scorecard-action pins in .lakehouse/pins.json with the SHAs already used by the workflows on main, so check:pins passes again.
+
 ## 0.2.1
 
 ### Patch Changes
