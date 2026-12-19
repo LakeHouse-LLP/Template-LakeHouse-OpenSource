@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+### Patch Changes
+
+- [#43](https://github.com/LakeHouse-LLP/Template-LakeHouse-OpenSource/pull/43) [`ae94c1a`](https://github.com/LakeHouse-LLP/Template-LakeHouse-OpenSource/commit/ae94c1ae82c574694627217d6755738457cf7616) Thanks [@zsenarchitect](https://github.com/zsenarchitect)! - Bump github/codeql-action init, analyze, and upload-sarif together from v4.39.1 to v4.39.3 and sync the .lakehouse/pins.json pin, replacing the three separate Dependabot PRs that could not merge singly.
+
 ## 0.2.2
 
 ### Patch Changes
