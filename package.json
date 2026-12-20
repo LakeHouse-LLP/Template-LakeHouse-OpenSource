@@ -1,6 +1,6 @@
 {
   "name": "@lakehouse/template-opensource",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "description": "Public open-source project template (LakeHouse brand; see .lakehouse/org.json)",
   "type": "module",
   "engines": {
