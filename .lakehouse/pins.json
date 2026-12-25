@@ -48,8 +48,8 @@
       "sha": "33d7b85da1a04171e211befe2c739303b9a4c066"
     },
     "ossf/scorecard-action": {
-      "tag": "v2.5.0",
-      "sha": "fa7117db83c52d787ae5a89f350999701505d78e"
+      "tag": "v2.6.0",
+      "sha": "23f22cd43608bae7a1f1fa2603d7314dee9538a5"
     },
     "lycheeverse/lychee-action": {
       "tag": "v2.9.0",
@@ -64,8 +64,8 @@
       "sha": "15733dbdfeedb4f7fdb73d13c6f5ac83b710fab8"
     },
     "changesets/action": {
-      "tag": "v2.1.2",
-      "sha": "ae32849d5ba541f9ae29e40e22a623bc13562f51"
+      "tag": "v2.2.0",
+      "sha": "8e7ff653316c02f4d48119ea3c54515d9625d65a"
     },
     "actions/attest-build-provenance": {
       "tag": "v4.2.2",
